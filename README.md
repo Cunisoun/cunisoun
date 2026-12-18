@@ -49,7 +49,7 @@
 ###
 
 <div data-importer="profile-views" align="left">
-  <img data-importer="profile-views" src="https://visitor-badge.laobi.icu/badge?page_id=cunisoun.cunisoun&right_color=seagreen"  />
+  <img data-importer="profile-views" src="https://visitor-badge.laobi.icu/badge?page_id=cunisoun.cunisoun&right_color=seagreen&query_only=true"  />
 </div>
 
 ###
